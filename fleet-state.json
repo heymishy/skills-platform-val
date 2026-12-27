@@ -1,21 +1,21 @@
 {
-  "generatedAt": "2026-12-27T18:11:42.828Z",
+  "generatedAt": "2026-12-27T19:08:07.181Z",
   "squads": [
     {
       "squadId": "squad-alpha",
       "stage": "unknown",
       "health": "unknown",
-      "updatedAt": "2026-12-27T18:11:42.828Z",
+      "updatedAt": "2026-12-27T19:08:07.181Z",
       "sourceUrl": "https://raw.githubusercontent.com/example-org/squad-alpha-repo/master/.github/pipeline-state.json",
-      "error": "HTTP 503"
+      "error": "HTTP 404"
     },
     {
       "squadId": "squad-beta",
       "stage": "unknown",
       "health": "unknown",
-      "updatedAt": "2026-12-27T18:11:42.828Z",
+      "updatedAt": "2026-12-27T19:08:07.181Z",
       "sourceUrl": "https://raw.githubusercontent.com/example-org/squad-beta-repo/master/.github/pipeline-state.json",
-      "error": "HTTP 503"
+      "error": "HTTP 404"
     }
   ]
 }
